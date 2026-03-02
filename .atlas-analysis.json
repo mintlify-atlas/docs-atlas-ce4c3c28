@@ -1,0 +1,242 @@
+{
+  "projectType": "saas",
+  "projectName": "Stack Auth",
+  "projectDescription": "Open-source authentication and user management platform for modern applications",
+  "theme": "palm",
+  "primaryColor": "#7c3aed",
+  "lightColor": "#a78bfa",
+  "darkColor": "#5b21b6",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/authentication",
+              "concepts/users-and-teams",
+              "concepts/permissions",
+              "concepts/sessions"
+            ]
+          },
+          {
+            "group": "Authentication Methods",
+            "pages": [
+              "auth/oauth",
+              "auth/email-password",
+              "auth/magic-links",
+              "auth/passkeys",
+              "auth/anonymous"
+            ]
+          },
+          {
+            "group": "UI Components",
+            "pages": [
+              "components/overview",
+              "components/sign-in",
+              "components/sign-up",
+              "components/account-settings",
+              "components/user-button",
+              "components/team-switcher"
+            ]
+          },
+          {
+            "group": "Teams & Organizations",
+            "pages": [
+              "teams/overview",
+              "teams/creating-teams",
+              "teams/permissions",
+              "teams/invitations"
+            ]
+          },
+          {
+            "group": "Customization",
+            "pages": [
+              "customization/styling",
+              "customization/email-templates",
+              "customization/custom-domains",
+              "customization/branding"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "advanced/webhooks",
+              "advanced/impersonation",
+              "advanced/m2m-auth",
+              "advanced/oauth-connections",
+              "advanced/jwt-tokens"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/hosted",
+              "deployment/self-hosting",
+              "deployment/environment-variables",
+              "deployment/production-checklist"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDK Reference",
+        "groups": [
+          {
+            "group": "Next.js SDK",
+            "pages": [
+              "sdk/nextjs/overview",
+              "sdk/nextjs/stack-app",
+              "sdk/nextjs/user-objects",
+              "sdk/nextjs/team-objects",
+              "sdk/nextjs/hooks"
+            ]
+          },
+          {
+            "group": "React SDK",
+            "pages": [
+              "sdk/react/overview",
+              "sdk/react/getting-started",
+              "sdk/react/hooks"
+            ]
+          },
+          {
+            "group": "JavaScript SDK",
+            "pages": [
+              "sdk/javascript/overview",
+              "sdk/javascript/getting-started",
+              "sdk/javascript/api-methods"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/errors"
+            ]
+          },
+          {
+            "group": "Users",
+            "pages": [
+              "api/users/list",
+              "api/users/get",
+              "api/users/create",
+              "api/users/update",
+              "api/users/delete"
+            ]
+          },
+          {
+            "group": "Teams",
+            "pages": [
+              "api/teams/list",
+              "api/teams/get",
+              "api/teams/create",
+              "api/teams/update",
+              "api/teams/delete"
+            ]
+          },
+          {
+            "group": "Authentication",
+            "pages": [
+              "api/auth/oauth",
+              "api/auth/password",
+              "api/auth/magic-link",
+              "api/auth/sessions"
+            ]
+          },
+          {
+            "group": "Webhooks",
+            "pages": [
+              "api/webhooks/overview",
+              "api/webhooks/events",
+              "api/webhooks/verification"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Integration Guides",
+            "pages": [
+              "guides/nextjs-integration",
+              "guides/react-integration",
+              "guides/backend-integration",
+              "guides/convex-integration"
+            ]
+          },
+          {
+            "group": "Use Cases",
+            "pages": [
+              "guides/b2b-saas",
+              "guides/multi-tenant-apps",
+              "guides/mobile-apps",
+              "guides/serverless"
+            ]
+          },
+          {
+            "group": "Migration Guides",
+            "pages": [
+              "guides/migrate-from-auth0",
+              "guides/migrate-from-clerk",
+              "guides/migrate-from-supabase",
+              "guides/migrate-from-firebase"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "OAuth, password, magic link, and passkey authentication",
+    "Pre-built UI components for sign-in, sign-up, and account management",
+    "Team and organization management with role-based access control",
+    "User management dashboard with analytics",
+    "Webhooks for real-time event notifications",
+    "Customizable email templates with WYSIWYG editor",
+    "JWT token management and session handling",
+    "OAuth token management for third-party APIs",
+    "User impersonation for debugging and support",
+    "M2M authentication for service-to-service communication",
+    "Multi-tenancy and B2B features",
+    "Self-hosting and export capabilities"
+  ],
+  "publicApiSurface": [
+    "StackClientApp - Client-side SDK entry point",
+    "StackServerApp - Server-side SDK entry point",
+    "useUser() - React hook for current user",
+    "useStackApp() - React hook for Stack instance",
+    "<SignIn /> - Sign-in UI component",
+    "<SignUp /> - Sign-up UI component",
+    "<AccountSettings /> - Account settings UI component",
+    "<UserButton /> - User profile button component",
+    "<SelectedTeamSwitcher /> - Team switcher component",
+    "CurrentUser - Current user object type",
+    "ServerUser - Server-side user object type",
+    "Team - Team/organization object type",
+    "POST /api/v1/auth/oauth/authorize - OAuth authorization",
+    "POST /api/v1/auth/password/sign-in - Password sign-in",
+    "POST /api/v1/auth/magic-link/send - Send magic link",
+    "GET /api/v1/users - List users",
+    "GET /api/v1/teams - List teams",
+    "POST /api/v1/users - Create user",
+    "PATCH /api/v1/users/:id - Update user",
+    "DELETE /api/v1/users/:id - Delete user"
+  ]
+}
